@@ -17,10 +17,10 @@ export const TURKEY = {
   width: 76,
   height: 58,
   duckHeight: 34,
-  jumpVelocity: 1080,
-  gravity: 2900,
+  jumpVelocity: 1180,
+  gravity: 2700,
   /** A second jump in mid-air, smaller than the first. */
-  doubleJumpVelocity: 880,
+  doubleJumpVelocity: 950,
 };
 
 export const FARMER = {
